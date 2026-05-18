@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Отзывы — AISGARD</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reviews.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="index.html" class="logo">AISGARD <span class="logo-snowflake">❄</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#catalog">Каталог</a></li>
+      <li><a href="index.html#about-us">О нас</a></li>
+      <li><a href="reviews.html" class="nav-link--active">Отзывы</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </div>
+  <div class="nav-right">
+    <a href="login.html" class="nav-icon" title="Войти">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </a>
+    <a href="cart.html" class="nav-icon" title="Корзина">
+      <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    </a>
+  </div>
+
+  <button class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="index.html#catalog">Каталог</a>
+  <a href="index.html#about-us">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</div>
+
+<!-- PAGE -->
+<div class="page-wrap">
+  <div class="container">
+
+    <!-- Page header -->
+    <div class="page-header">
+      <div class="page-header__left">
+        <h1 class="page-title">Отзывы о компании</h1>
+        <p class="page-sub">Что говорят наши клиенты о работе AISGARD</p>
+      </div>
+      <div class="page-header__right">
+        <div class="rating-summary">
+          <span class="rating-big">4.8</span>
+          <div>
+            <div class="rating-stars-big">
+              <span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+              <span class="star star--half">★</span>
+            </div>
+            <p class="rating-total">47 отзывов</p>
+          </div>
+        </div>
+        <button class="btn-write" onclick="openPopup()">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke-width="2" stroke-linecap="round"/></svg>
+          Оставить отзыв
+        </button>
+      </div>
+    </div>
+
+    <!-- Rating bars -->
+    <div class="rating-bars">
+      <div class="rating-bar">
+        <span class="bar-label">5 ★</span>
+        <div class="bar-track"><div class="bar-fill" style="width:74%"></div></div>
+        <span class="bar-count">35</span>
+      </div>
+      <div class="rating-bar">
+        <span class="bar-label">4 ★</span>
+        <div class="bar-track"><div class="bar-fill" style="width:17%"></div></div>
+        <span class="bar-count">8</span>
+      </div>
+      <div class="rating-bar">
+        <span class="bar-label">3 ★</span>
+        <div class="bar-track"><div class="bar-fill bar-fill--yellow" style="width:6%"></div></div>
+        <span class="bar-count">3</span>
+      </div>
+      <div class="rating-bar">
+        <span class="bar-label">2 ★</span>
+        <div class="bar-track"><div class="bar-fill bar-fill--red" style="width:2%"></div></div>
+        <span class="bar-count">1</span>
+      </div>
+      <div class="rating-bar">
+        <span class="bar-label">1 ★</span>
+        <div class="bar-track"><div class="bar-fill bar-fill--red" style="width:0%"></div></div>
+        <span class="bar-count">0</span>
+      </div>
+    </div>
+
+    <!-- Reviews list -->
+    <div class="reviews-list" id="reviewsList">
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="review-avatar review-avatar--teal">И</div>
+          <div class="review-meta">
+            <p class="review-name">Игорь</p>
+            <div class="review-stars">
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+            </div>
+          </div>
+          <span class="review-date">14 апреля 2026</span>
+        </div>
+        <p class="review-text">Заказал техобслуживание вентиляционной системы для офиса. Всё сделали профессионально и в срок. Объяснили причины загрязнения и дали рекомендации по эксплуатации. Составили договор на регулярное ТО — будем сотрудничать постоянно.</p>
+        <div class="review-footer">
+          <span class="review-tag">Техническое обслуживание</span>
+          <div class="review-votes">
+          <button class="vote-btn vote-up" onclick="vote(this, 1)">
+            <img src="img/like.svg" alt="👍" class="vote-icon" width="15" height="15">
+          <span>36</span>
+          </button>
+          <button class="vote-btn vote-down" onclick="vote(this, -1)">
+            <img src="img/dislike.svg" alt="👎" class="vote-icon" width="15" height="15">
+          <span>0</span>
+          </button>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="review-avatar review-avatar--orange">Д</div>
+          <div class="review-meta">
+            <p class="review-name">Дмитрий</p>
+            <div class="review-stars">
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+            </div>
+          </div>
+          <span class="review-date">19 марта 2026</span>
+        </div>
+        <p class="review-text">Обращался по поводу ремонта кофемашины. Мастер приехал на следующий день, быстро нашёл проблему — засор в системе подачи воды. Всё починили за час прямо на месте. Цена адекватная, дали гарантию на 6 месяцев. Буду обращаться ещё.</p>
+        <div class="review-footer">
+          <span class="review-tag">Ремонт и обслуживание</span>
+          <div class="review-votes">
+            <button class="vote-btn vote-up" onclick="vote(this, 1)">
+              <img src="img/like.svg" alt="👍" class="vote-icon" width="15" height="15">
+            <span>8</span>
+            </button>
+            <button class="vote-btn vote-down" onclick="vote(this, 1)">
+              <img src="img/dislike.svg" alt="👎" class="vote-icon" width="15" height="15">
+            <span>0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="review-avatar">Е</div>
+          <div class="review-meta">
+            <p class="review-name">Евгения</p>
+            <div class="review-stars">
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+            </div>
+          </div>
+          <span class="review-date">08 января 2026</span>
+        </div>
+        <p class="review-text">Морозилка просто огромная по сравнению с моим старым норд. Замораживает отлично — карпов наморозила пока рыба на рынке дешёвая. Детям понравилось, что когда дверцу не закрыть — холодильник мигает и пищает. В целом всё понравилось, хочу чтобы подольше работал.</p>
+        <div class="review-footer">
+          <span class="review-tag">Холодильное оборудование</span>
+          <div class="review-votes">
+            <button class="vote-btn vote-up" onclick="vote(this, 1)">
+              <img src="img/like.svg" alt="👍" class="vote-icon" width="15" height="15">
+              <span>24</span>
+            </button>
+            <button class="vote-btn vote-down" onclick="vote(this, 1)">
+              <img src="img/dislike.svg" alt="👎" class="vote-icon" width="15" height="15">
+              <span>0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="review-avatar review-avatar--green">А</div>
+          <div class="review-meta">
+            <p class="review-name">Александр</p>
+            <div class="review-stars">
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star">★</span>
+            </div>
+          </div>
+          <span class="review-date">15 февраля 2026</span>
+        </div>
+        <p class="review-text">Брали для ресторана, работает уже несколько месяцев без нареканий. При первом включении был небольшой запах пластика — прошёл через пару дней. Доставка прошла без повреждений, упаковка надёжная. В целом доволен, рекомендую.</p>
+        <div class="review-footer">
+          <span class="review-tag">Холодильное оборудование</span>
+          <div class="review-votes">
+            <button class="vote-btn vote-up" onclick="vote(this, 1)">
+              <img src="img/like.svg" alt="👍" class="vote-icon" width="15" height="15">
+              <span>13</span>
+            </button>
+            <button class="vote-btn vote-down" onclick="vote(this, 1)">
+              <img src="img/dislike.svg" alt="👎" class="vote-icon" width="15" height="15">
+              <span>4</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="review-avatar review-avatar--purple">М</div>
+          <div class="review-meta">
+            <p class="review-name">Марина</p>
+            <div class="review-stars">
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span><span class="star star--filled">★</span>
+              <span class="star star--filled">★</span>
+            </div>
+          </div>
+          <span class="review-date">03 марта 2026</span>
+        </div>
+        <p class="review-text">Отличный холодильник! Дизайн стильный, вписался в интерьер кухни. Работает тихо. No Frost в морозильнике — просто спасение, больше не нужно размораживать вручную. Температура держится стабильно. Очень довольна, уже посоветовала подруге.</p>
+        <div class="review-footer">
+          <span class="review-tag">Холодильное оборудование</span>
+          <div class="review-votes">
+            <button class="vote-btn vote-up" onclick="vote(this, 1)">
+              <img src="img/like.svg" alt="👍" class="vote-icon" width="15" height="15">
+              <span>14</span>
+            </button>
+            <button class="vote-btn vote-down" onclick="vote(this, 1)">
+              <img src="img/dislike.svg" alt="👎" class="vote-icon" width="15" height="15">
+              <span>1</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+    </div>
+  </div>
+</div>
+
+<!-- POPUP: Написать отзыв -->
+<div class="popup-overlay" id="writePopup" onclick="closeOnOverlay(event)">
+  <div class="popup">
+    <button class="popup-close" onclick="closePopup()" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <h2 class="popup-title">Оставить отзыв</h2>
+    <p class="popup-sub">Отзыв будет опубликован от имени <strong id="popupUserName"></strong></p>
+
+    <form class="popup-form" onsubmit="submitReview(event)" novalidate>
+
+      <div class="popup-field">
+        <label class="popup-field-label">Оценка</label>
+        <div class="star-picker">
+          <span class="pick-star" onclick="pickStar(1)">★</span>
+          <span class="pick-star" onclick="pickStar(2)">★</span>
+          <span class="pick-star" onclick="pickStar(3)">★</span>
+          <span class="pick-star" onclick="pickStar(4)">★</span>
+          <span class="pick-star" onclick="pickStar(5)">★</span>
+        </div>
+        <input type="hidden" id="rRating" value="0">
+      </div>
+
+      <div class="popup-field">
+        <label class="popup-field-label">Категория</label>
+        <select id="rCategory" class="popup-input popup-select">
+          <option value="">Выберите категорию</option>
+          <option>Холодильное оборудование</option>
+          <option>Ремонт и обслуживание</option>
+          <option>Техническое обслуживание</option>
+          <option>Запчасти</option>
+          <option>Доставка</option>
+        </select>
+      </div>
+
+      <div class="popup-field">
+        <label class="popup-field-label">Ваш отзыв</label>
+        <textarea id="rText" class="popup-input popup-textarea" placeholder="Расскажите о своём опыте работы с нами..." rows="4"></textarea>
+      </div>
+
+      <p class="popup-error" id="rError"></p>
+      <button type="submit" class="popup-btn">Отправить отзыв</button>
+
+    </form>
+  </div>
+</div>
+
+<!-- POPUP: Успех -->
+<div class="popup-overlay" id="successPopup" onclick="closeOnOverlay(event)">
+  <div class="popup popup--success">
+    <button class="popup-close" onclick="closeSuccess()" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="success-icon">
+      <svg viewBox="0 0 56 56" fill="none">
+        <circle cx="28" cy="28" r="26" stroke-width="2"/>
+        <path d="M17 28l8 8 14-14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2 class="popup-title">Спасибо за отзыв!</h2>
+    <p class="popup-sub">Ваш отзыв отправлен на модерацию и скоро появится на сайте.</p>
+    <button class="popup-btn popup-btn--outline" onclick="closeSuccess()">Закрыть</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-socials">
+      <div class="social-icons">
+        <a href="https://t.me/yourname" target="_blank" class="social-icon"><img src="img/tg.png" alt="Telegram"></a>
+        <a href="https://wa.me/79999999999" target="_blank" class="social-icon"><img src="img/wa.png" alt="WhatsApp"></a>
+        <a href="https://vk.com/yourpage" target="_blank" class="social-icon"><img src="img/vk.png" alt="VK"></a>
+      </div>
+      <div class="footer-logo-text">AISGARD ❄</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.7 9.68 19.79 19.79 0 01.68 4.13 2 2 0 012.68 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7 9.91a16 16 0 006 6l.87-.87a2 2 0 012.11-.45c.9.31 1.83.52 2.81.7A2 2 0 0122 17.18v-.26z"/></svg>
+        <span><strong>+7-495-364-57-66</strong></span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>г. Москва</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>info@aisgard.ru</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Пн-пт : 9:00-21:00</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <span>Политика конфиденциальности</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>ИНН 9755304386</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ── Popup ── */
+const currentUser = { name: 'Мария' }; // потом заменишь на реальные данные из авторизации
+
+function openPopup() {
+  document.getElementById('popupUserName').textContent = currentUser.name;
+  document.getElementById('writePopup').classList.add('popup-open');
+  document.body.classList.add('popup-lock');
+}
+function closePopup() {
+  document.getElementById('writePopup').classList.remove('popup-open');
+  document.body.classList.remove('popup-lock');
+}
+function closeSuccess() {
+  document.getElementById('successPopup').classList.remove('popup-open');
+  document.body.classList.remove('popup-lock');
+}
+function closeOnOverlay(e) {
+  if (e.target === e.currentTarget) {
+    e.currentTarget.classList.remove('popup-open');
+    document.body.classList.remove('popup-lock');
+  }
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.popup-overlay.popup-open').forEach(el => {
+      el.classList.remove('popup-open');
+    });
+    document.body.classList.remove('popup-lock');
+  }
+});
+
+/* ── Stars ── */
+let selectedRating = 0;
+function pickStar(val) {
+  selectedRating = val;
+  document.getElementById('rRating').value = val;
+  document.querySelectorAll('.pick-star').forEach((s, i) => {
+    s.classList.toggle('pick-star--active', i < val);
+  });
+}
+
+/* ── Submit ── */
+function submitReview(e) {
+  e.preventDefault();
+  const name = currentUser.name;
+  const rating = parseInt(document.getElementById('rRating').value);
+  const text   = document.getElementById('rText').value.trim();
+  const err    = document.getElementById('rError');
+
+ 
+  if (!rating)        { err.textContent = 'Пожалуйста, выберите оценку'; return; }
+  if (text.length < 10) { err.textContent = 'Напишите немного больше об опыте'; return; }
+  err.textContent = '';
+
+  closePopup();
+  document.getElementById('successPopup').classList.add('popup-open');
+  document.body.classList.add('popup-lock');
+
+  /* Reset form */
+  document.getElementById('rName').value = '';
+  document.getElementById('rText').value = '';
+  document.getElementById('rRating').value = '0';
+  selectedRating = 0;
+  document.querySelectorAll('.pick-star').forEach(s => s.classList.remove('pick-star--active'));
+}
+
+/* ── Vote ── */
+function vote(btn, dir) {
+  const span = btn.querySelector('span');
+  const isUp = btn.classList.contains('vote-up');
+
+  if (btn.dataset.voted) {
+    btn.dataset.voted = '';
+    span.textContent = parseInt(span.textContent) - 1;
+    btn.classList.remove(isUp ? 'vote-btn--voted-up' : 'vote-btn--voted-down');
+  } else {
+    btn.dataset.voted = '1';
+    span.textContent = parseInt(span.textContent) + 1;
+    btn.classList.add(isUp ? 'vote-btn--voted-up' : 'vote-btn--voted-down');
+  }
+}
+</script>
+
+
+<script>
+(function() {
+  var burger = document.getElementById('navBurger');
+  var menu = document.getElementById('navMobileMenu');
+  if (!burger || !menu) return;
+  burger.addEventListener('click', function() {
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  document.addEventListener('click', function(e) {
+    if (!burger.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  });
+})();
+</script>
+</body>
+</html>

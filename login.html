@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вход — AISGARD</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="index.html" class="logo">AISGARD <span class="logo-snowflake">❄</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#catalog">Каталог</a></li>
+      <li><a href="index.html#about-us">О нас</a></li>
+      <li><a href="reviews.html">Отзывы</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </div>
+
+  <button class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="index.html#catalog">Каталог</a>
+  <a href="index.html#about-us">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</div>
+
+<!-- PAGE BODY -->
+<div class="auth-page">
+
+  <div class="auth-card">
+
+    <h1 class="auth-title">Вход</h1>
+
+    <form class="auth-form" onsubmit="handleLogin(event)">
+
+      <div class="field-wrap">
+        <input
+          type="text"
+          class="auth-input"
+          id="loginPhone"
+          placeholder="Номер телефона/email"
+          autocomplete="username"
+        >
+      </div>
+
+      <div class="field-wrap">
+        <input
+          type="password"
+          class="auth-input"
+          id="loginPassword"
+          placeholder="Пароль"
+          autocomplete="current-password"
+        >
+        <button type="button" class="btn-eye" onclick="togglePassword('loginPassword', this)" aria-label="Показать пароль">
+          <svg viewBox="0 0 24 24" fill="none" class="eye-icon eye-off">
+            <path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19m-6.72-1.07a3 3 0 11-4.24-4.24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="1" y1="1" x2="23" y2="23" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" class="eye-icon eye-on" style="display:none">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3" stroke-width="1.8"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Сообщение об ошибке -->
+      <p class="auth-error" id="loginError" style="display:none; color:#EF4444; font-size:13px; margin-bottom:12px; text-align:center;"></p>
+
+      <div class="auth-row">
+        <label class="toggle-wrap">
+          <div class="toggle">
+            <input type="checkbox" id="rememberMe">
+            <span class="toggle-slider"></span>
+          </div>
+          <span class="toggle-label">запомнить меня</span>
+        </label>
+        <a href="#" class="link-forgot">забыли пароль?</a>
+      </div>
+
+      <button type="submit" class="btn-auth">Войти</button>
+
+      <div class="social-login">
+        <div class="social-login-divider">
+          <span class="divider-line"></span>
+          <span class="divider-text">или войти через</span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="social-login-btns">
+          <button type="button" class="btn-social btn-social--vk">
+            <img src="img/vk.svg" alt="VK" class="social-btn-icon">
+            VK ID
+          </button>
+          <button type="button" class="btn-social btn-social--google">
+            <svg viewBox="0 0 24 24" class="social-btn-icon" fill="none">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+            Google
+          </button>
+        </div>
+      </div>
+
+      <p class="auth-switch">
+        Еще нет аккаунта?
+        <a href="register.html" class="link-accent">Регистрация</a>
+      </p>
+
+    </form>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-socials">
+      <div class="social-icons">
+        <a href="https://t.me/yourname" target="_blank" class="social-icon">
+          <img src="img/tg.png" alt="Telegram">
+        </a>
+        <a href="https://wa.me/79999999999" target="_blank" class="social-icon">
+          <img src="img/wa.png" alt="WhatsApp">
+        </a>
+        <a href="https://vk.com/yourpage" target="_blank" class="social-icon">
+          <img src="img/vk.png" alt="VK">
+        </a>
+      </div>
+      <div class="footer-logo-text">AISGARD ❄</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.7 9.68 19.79 19.79 0 01.68 4.13 2 2 0 012.68 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7 9.91a16 16 0 006 6l.87-.87a2 2 0 012.11-.45c.9.31 1.83.52 2.81.7A2 2 0 0122 17.18v-.26z"/></svg>
+        <span><strong>+7-495-364-57-66</strong></span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>г. Москва</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>info@aisgard.ru</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Пн-пт : 9:00-21:00</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <span>Политика конфиденциальности</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>ИНН 9755304386</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="store.js"></script>
+<script>
+function togglePassword(id, btn) {
+  const input = document.getElementById(id);
+  const isHidden = input.type === 'password';
+  input.type = isHidden ? 'text' : 'password';
+  btn.querySelector('.eye-off').style.display = isHidden ? 'none' : '';
+  btn.querySelector('.eye-on').style.display  = isHidden ? '' : 'none';
+}
+
+function handleLogin(e) {
+  e.preventDefault();
+
+  const login    = document.getElementById('loginPhone').value.trim();
+  const password = document.getElementById('loginPassword').value.trim();
+  const errEl    = document.getElementById('loginError');
+
+// СТАЛО
+  let user = USERS.find(u => u.login === login && u.password === password);
+
+  if (!user) {
+    try {
+      const registered = JSON.parse(localStorage.getItem('aisgard_registered_users') || '[]');
+      user = registered.find(u => u.login === login && u.password === password);
+    } catch {}
+  }
+
+  if (!user) {
+    errEl.textContent = 'Неверный логин или пароль';
+    errEl.style.display = 'block';
+    return;
+  }
+
+  // Сохраняем сессию
+  localStorage.setItem('aisgard_user', JSON.stringify({ login: user.login, name: user.name }));
+
+  // Редирект в профиль
+  window.location.href = 'profile.html';
+}
+
+
+// Показываем сообщение если пришли после регистрации
+document.addEventListener('DOMContentLoaded', () => {
+  if (new URLSearchParams(location.search).get('registered') === '1') {
+    const errEl = document.getElementById('loginError');
+    if (errEl) {
+      errEl.textContent = '✓ Регистрация прошла успешно! Войдите в аккаунт.';
+      errEl.style.display = 'block';
+      errEl.style.color = '#16A34A';
+    }
+  }
+});
+</script>
+
+
+<script>
+(function() {
+  var burger = document.getElementById('navBurger');
+  var menu = document.getElementById('navMobileMenu');
+  if (!burger || !menu) return;
+  burger.addEventListener('click', function() {
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  document.addEventListener('click', function(e) {
+    if (!burger.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  });
+})();
+</script>
+</body>
+</html>

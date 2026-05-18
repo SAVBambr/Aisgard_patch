@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AISGARD — Мы заботимся о вашем комфорте</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="index.html" class="logo">AISGARD <span class="logo-snowflake">❄</span></a>
+    <ul class="nav-links">
+      <li><a href="#catalog">Каталог</a></li>
+      <li><a href="#about-us">О нас</a></li>
+      <li><a href="reviews.html">Отзывы</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </div>
+  <div class="nav-right">
+    <a href="login.html" class="nav-icon nav-icon--link" title="Войти">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </a>
+    <a href="cart.html" class="nav-icon nav-icon--link" title="Корзина">
+      <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    </a>
+  </div>
+
+  <button class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="#catalog">Каталог</a>
+  <a href="#about-us">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-title">СЕРВИСНАЯ КОМПАНИЯ</div>
+    <h1>Заботимся<br>о вашем <span class="accent">комфорте</span></h1>
+    <p class="hero-subtitle">Профессиональный ремонт и обслуживание коммерческого оборудования быстро, надёжно, <br>с гарантией</p>
+    <div class="hero-actions">
+      <div class="search-wrapper">
+        <svg viewBox="0 0 24 24" class="search-icon-inner">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="M21 21l-4.35-4.35"/>
+        </svg>
+        <input type="text" class="search-input" placeholder="Поиск по сайту...">
+      </div>
+      <a href="#cta" class="btn-consult">Получить консультацию</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-img-placeholder"></div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands">
+  <span class="brands-label">Замена запчастей:</span>
+  <div class="brands-list">
+    <span class="brand-item"><img src="img/atlant.svg" alt="Атлант"></span>
+    <span class="brand-item"><img src="img/bork.svg" alt="BORK"></span>
+    <span class="brand-item"><img src="img/Hyundai-Logo.png" alt="Hyundai"></span>
+    <span class="brand-item"><img src="img/Panasonic_logo.png" alt="Panasonic"></span>
+    <span class="brand-item"><img src="img/LG_logo.png" alt="LG"></span>
+    <span class="brand-item"><img src="img/Samsung.png" alt="Samsung"></span>
+    <span class="brand-item"><img src="img/bosch.png" alt="Bosch"></span>
+  </div>
+</div>
+
+<!-- WHAT WE DO -->
+<section class="what-we-do" id="about-us">
+  <div class="section-header">
+    <span class="section-label">Наши услуги</span>
+    <h2>Что мы делаем</h2>
+    <p class="section-sub">Полный цикл работ от техосмотра до запуска</p>
+  </div>
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="20" stroke-width="1.5"/>
+          <path d="M16 32l4-8 4 4 4-10 4 6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="14" r="3" stroke-width="1.5"/>
+          <path d="M20 14h-4M28 14h4" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Диагностика и ремонт</h3>
+      <p>Выявляем неисправности любой сложности. Работаем с тепловым, холодильным, вентиляционным и другим коммерческим оборудованием.</p>
+      <ul class="service-list">
+        <li>Выезд мастера в день обращения</li>
+        <li>Диагностика за 30 минут</li>
+        <li>Гарантия на работы до 12 месяцев</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" fill="none">
+          <rect x="8" y="12" width="32" height="24" rx="4" stroke-width="1.5"/>
+          <path d="M16 24h16M16 30h10" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M24 12V8M20 8h8" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="34" cy="18" r="3" stroke-width="1.5"/>
+          <path d="M34 15v-3M34 24v3M31 18h-3M40 18h-3" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Техническое обслуживание</h3>
+      <p>Регулярное ТО продлевает жизнь оборудования и предотвращает внезапные поломки в самый неподходящий момент.</p>
+      <ul class="service-list">
+        <li>Договоры на обслуживание</li>
+        <li>Плановые визиты по расписанию</li>
+        <li>Приоритетный выезд при аварии</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M12 36V20l12-8 12 8v16H12z" stroke-width="1.5" stroke-linejoin="round"/>
+          <rect x="20" y="26" width="8" height="10" rx="1" stroke-width="1.5"/>
+          <path d="M18 20h12M24 12v4" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M8 36h32" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Поставка запчастей</h3>
+      <p>Собственный склад оригинальных комплектующих. Редкие детали доставляем в течение 1–3 рабочих дней под заказ.</p>
+      <ul class="service-list">
+        <li>Оригинальные и совместимые детали</li>
+        <li>Более 5 000 позиций в наличии</li>
+        <li>Доставка по всей России</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- PORTFOLIO / PHOTOS -->
+<section class="portfolio">
+  <div class="section-header">
+    <span class="section-label">Наши работы</span>
+    <h2>Фотографии выполняемых работ</h2>
+    <p class="section-sub">Более 2 000 успешных ремонтов, убедитесь сами</p>
+  </div>
+  <div class="portfolio-grid">
+    <div class="portfolio-item portfolio-item--large">
+      <div class="portfolio-img" style="background:url('img/холод.jpg') center/cover no-repeat, linear-gradient(135deg,#dbe8f8,#c5d9f0)">
+        <div class="portfolio-overlay">
+          <span>Ремонт холодильного стеллажа</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img" style="background:url('img/вентиляция.jpg') center/cover no-repeat, linear-gradient(135deg,#d8eee4,#b9ddc9)">
+        <div class="portfolio-overlay">
+          <span>Обслуживание вентиляции</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img" style="background:url('img/кофе.png') center/cover no-repeat, linear-gradient(135deg,#fde8d0,#f5cfa8)">
+        <div class="portfolio-overlay">
+          <span>Ремонт кофе-машины</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img" style="background:url('img/блендерр.png') center/cover no-repeat, linear-gradient(135deg,#e8d8f5,#d0b9e8)">
+        <div class="portfolio-overlay">
+          <span>Замена запчастей блендера</span>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img" style="background:url('img/ремонт-машины.jpg') center/cover no-repeat, linear-gradient(135deg,#f5e8d0,#e8d0a8)">
+        <div class="portfolio-overlay">
+          <span>Ремонт стиральной машины</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories" id="catalog">
+  <div class="section-header">
+    <span class="section-label">Каталог</span>
+    <h2>Оборудование<br>по категориям</h2>
+  </div>
+  <div class="cat-grid">
+
+<a href="catalog.html?cat=тепловое" class="cat-card">
+  <div class="cat-icon">
+    <svg viewBox="0 0 36 36" fill="none">
+      <rect x="4" y="8" width="28" height="20" rx="3" stroke-width="1.4"/>
+      <path d="M4 16h28M12 24v4M24 24v4M8 24h20" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="18" cy="12" r="2" stroke-width="1.4"/>
+    </svg>
+  </div>
+  <span class="cat-name">Тепловое</span>
+</a>
+
+<a href="catalog.html?cat=холодильное" class="cat-card">
+  <div class="cat-icon">
+    <svg viewBox="0 0 36 36" fill="none">
+      <rect x="6" y="4" width="24" height="28" rx="3" stroke-width="1.4"/>
+      <rect x="10" y="8" width="16" height="10" rx="2" stroke-width="1.4"/>
+      <path d="M10 22h16M10 26h10" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <span class="cat-name">Холодильное</span>
+</a>
+
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <rect x="4" y="12" width="28" height="12" rx="3" stroke-width="1.4"/>
+          <path d="M10 18h16M8 8c2 2 2 4 0 6M28 8c-2 2-2 4 0 6" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="3" stroke-width="1.4"/>
+        </svg>
+      </div>
+      <span class="cat-name">Вентиляционное</span>
+    </div>
+
+    <!-- Блендер вместо механического -->
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <!-- Чаша блендера -->
+          <path d="M11 8h14l-2 14H13L11 8z" stroke-width="1.4" stroke-linejoin="round"/>
+          <!-- Носик -->
+          <path d="M25 11l3-1-1 5-3-1" stroke-width="1.4" stroke-linejoin="round"/>
+          <!-- Крышка -->
+          <rect x="13" y="5" width="10" height="3" rx="1.5" stroke-width="1.4"/>
+          <!-- Ручка/основание -->
+          <rect x="14" y="22" width="8" height="3" rx="1" stroke-width="1.4"/>
+          <rect x="12" y="25" width="12" height="5" rx="2" stroke-width="1.4"/>
+          <!-- Кнопки на основании -->
+          <circle cx="16" cy="27.5" r="1" stroke-width="1.2"/>
+          <circle cx="20" cy="27.5" r="1" stroke-width="1.2"/>
+        </svg>
+      </div>
+      <span class="cat-name">Механическое</span>
+    </div>
+
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <rect x="6" y="4" width="24" height="28" rx="3" stroke-width="1.4"/>
+          <rect x="10" y="8" width="7" height="10" rx="2" stroke-width="1.4"/>
+          <rect x="19" y="8" width="7" height="10" rx="2" stroke-width="1.4"/>
+          <path d="M10 22h16M10 26h8" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="cat-name">Вендинговое</span>
+    </div>
+
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <path d="M6 28l4-16h16l4 16H6z" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M12 12V8a6 6 0 0112 0v4" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M10 20h16" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="cat-name">Упаковочное</span>
+    </div>
+
+    <!-- Кофе-машина -->
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <!-- Корпус машины -->
+          <rect x="5" y="8" width="20" height="22" rx="3" stroke-width="1.4"/>
+          <!-- Экран/панель -->
+          <rect x="8" y="11" width="14" height="7" rx="1.5" stroke-width="1.3"/>
+          <!-- Носик подачи кофе -->
+          <path d="M13 20v4M18 20v4" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Поддон -->
+          <rect x="7" y="27" width="16" height="2" rx="1" stroke-width="1.3"/>
+          <!-- Бак для воды сбоку -->
+          <rect x="25" y="12" width="6" height="12" rx="2" stroke-width="1.3"/>
+          <path d="M25 16h6M25 20h6" stroke-width="1.1" stroke-linecap="round"/>
+          <!-- Кнопки -->
+          <circle cx="12" cy="23" r="1.2" stroke-width="1.2"/>
+          <circle cx="19" cy="23" r="1.2" stroke-width="1.2"/>
+          <!-- Пар -->
+          <path d="M13 7c0-1 1-1.5 1-2.5M16 7c0-1 1-1.5 1-2.5" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="cat-name">Кофейное</span>
+    </div>
+
+    <!-- Стиральная машина -->
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <!-- Корпус -->
+          <rect x="4" y="5" width="28" height="27" rx="3" stroke-width="1.4"/>
+          <!-- Люк (иллюминатор) -->
+          <circle cx="18" cy="22" r="8" stroke-width="1.4"/>
+          <circle cx="18" cy="22" r="5" stroke-width="1.2"/>
+          <!-- Барабан намёк -->
+          <circle cx="18" cy="22" r="2" stroke-width="1.1"/>
+          <!-- Панель управления сверху -->
+          <path d="M4 12h28" stroke-width="1.3"/>
+          <!-- Кнопки -->
+          <circle cx="9" cy="8.5" r="1.5" stroke-width="1.2"/>
+          <rect x="13" y="7" width="8" height="3" rx="1.5" stroke-width="1.2"/>
+          <circle cx="27" cy="8.5" r="1.5" stroke-width="1.2"/>
+        </svg>
+      </div>
+      <span class="cat-name">Прачечное</span>
+    </div>
+
+    <!-- Провод с вилкой для аксессуаров -->
+    <div class="cat-card">
+      <div class="cat-icon">
+        <svg viewBox="0 0 36 36" fill="none">
+          <!-- Вилка -->
+          <rect x="13" y="4" width="10" height="12" rx="3" stroke-width="1.4"/>
+          <!-- Штырьки вилки -->
+          <line x1="16" y1="4" x2="16" y2="2" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="20" y1="4" x2="20" y2="2" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Корпус вилки низ -->
+          <path d="M16 16v2a2 2 0 002 2v0a2 2 0 002-2v-2" stroke-width="1.4" stroke-linecap="round"/>
+          <!-- Кабель виток -->
+          <path d="M18 20c0 0-6 2-6 6s3 4 3 4" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M18 20c0 0 6 2 6 6" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Конец кабеля - штекер -->
+          <rect x="12" y="30" width="6" height="4" rx="1.5" stroke-width="1.3"/>
+          <line x1="15" y1="34" x2="15" y2="35" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="cat-name">Аксессуары</span>
+    </div>
+
+    <a href="catalog.html" class="cat-card cat-all">
+      <div class="cat-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M5 12h14M12 5l7 7-7 7"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="cat-name">Ко всем товарам</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- CTA BLOCK -->
+<section class="cta-block" id="cta">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <span class="section-label section-label--light">Бесплатно</span>
+      <h2>Готовы обсудить проблему?</h2>
+      <p>Опишите задачу, а наш специалист перезвонит в течение 15 минут и предложит оптимальное решение</p>
+      <ul class="cta-points">
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke-width="1.4"/><path d="M6 10l3 3 5-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Без предоплаты
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke-width="1.4"/><path d="M6 10l3 3 5-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Выезд мастера в день обращения
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke-width="1.4"/><path d="M6 10l3 3 5-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Гарантия на все виды работ
+        </li>
+      </ul>
+    </div>
+    <div class="cta-form">
+      <p class="cta-form-title">Оставьте заявку</p>
+      <input type="text" placeholder="Ваше имя" class="cta-input">
+      <input type="tel" placeholder="+7 (___) ___-__-__" class="cta-input">
+      <textarea placeholder="Опишите неисправность..." class="cta-textarea"></textarea>
+      <button class="btn-cta-submit" onclick="submitCta(event)">Получить консультацию</button>
+      <p class="cta-privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+    </div>
+  </div>
+</section>
+
+
+<!-- POPUP: Заявка принята -->
+<div class="popup-overlay" id="ctaSuccess" onclick="if(event.target===this){this.classList.remove('popup-open');document.body.classList.remove('popup-lock')}">
+  <div class="popup popup--success">
+    <button class="popup-close" onclick="document.getElementById('ctaSuccess').classList.remove('popup-open');document.body.classList.remove('popup-lock')">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="success-icon">
+      <svg viewBox="0 0 56 56" fill="none">
+        <circle cx="28" cy="28" r="26" stroke-width="2"/>
+        <path d="M17 28l8 8 14-14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2 class="popup-title">Заявка принята!</h2>
+    <p class="popup-sub">Наш специалист перезвонит вам в течение 15 минут и обсудит детали.</p>
+    <button class="popup-btn popup-btn--outline" onclick="document.getElementById('ctaSuccess').classList.remove('popup-open');document.body.classList.remove('popup-lock')">Хорошо, спасибо</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-socials">
+      <div class="social-icons">
+        <a href="https://t.me/yourname" target="_blank" class="social-icon">
+          <img src="img/tg.png" alt="Telegram">
+        </a>
+        <a href="https://wa.me/79999999999" target="_blank" class="social-icon">
+          <img src="img/wa.png" alt="WhatsApp">
+        </a>
+        <a href="https://vk.com/yourpage" target="_blank" class="social-icon">
+          <img src="img/vk.png" alt="VK">
+        </a>
+      </div>
+      <div class="footer-logo-text">AISGARD ❄</div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.7 9.68 19.79 19.79 0 01.68 4.13 2 2 0 012.68 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7 9.91a16 16 0 006 6l.87-.87a2 2 0 012.11-.45c.9.31 1.83.52 2.81.7A2 2 0 0122 17.18v-.26z"/></svg>
+        <span><strong>+7-495-364-57-66</strong></span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>г. Москва</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>info@aisgard.ru</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Пн-пт : 9:00-21:00</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <span>Политика конфиденциальности</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>ИНН 9755304386</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+<script>
+function submitCta(e) {
+  e.preventDefault();
+
+  const inputs = document.querySelectorAll('.cta-input');
+  const name  = inputs[0].value.trim();
+  const phone = inputs[1].value.trim();
+
+  if (!name) {
+    inputs[0].style.borderColor = '#B91C1C';
+    inputs[0].focus();
+    return;
+  }
+  if (!phone || phone.replace(/\D/g,'').length < 10) {
+    inputs[1].style.borderColor = '#B91C1C';
+    inputs[1].focus();
+    return;
+  }
+
+  // Сброс подсветки
+  inputs[0].style.borderColor = '';
+  inputs[1].style.borderColor = '';
+
+  // Сброс формы
+  inputs[0].value = '';
+  inputs[1].value = '';
+  document.querySelector('.cta-textarea').value = '';
+
+  // Показать попап
+  document.getElementById('ctaSuccess').classList.add('popup-open');
+  document.body.classList.add('popup-lock');
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.getElementById('ctaSuccess').classList.remove('popup-open');
+    document.body.classList.remove('popup-lock');
+  }
+});
+</script>
+
+
+<script src="store.js"></script>
+<script src="main.js"></script>
+
+
+<script>
+(function() {
+  var burger = document.getElementById('navBurger');
+  var menu = document.getElementById('navMobileMenu');
+  if (!burger || !menu) return;
+  burger.addEventListener('click', function() {
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  document.addEventListener('click', function(e) {
+    if (!burger.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  });
+})();
+</script>
+</body>
+
+
+
+</html>

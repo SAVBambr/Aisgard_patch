@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог — AISGARD</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <a href="index.html" class="logo">AISGARD <span class="logo-snowflake">❄</span></a>
+    <ul class="nav-links">
+      <li><a href="#">Каталог</a></li>
+      <li><a href="index.html#about-us">О нас</a></li>
+      <li><a href="reviews.html">Отзывы</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </div>
+  <div class="nav-right">
+    <a href="login.html" class="nav-icon nav-icon--link" title="Войти">
+    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </a>
+    <a href="cart.html" class="nav-icon nav-icon--link" title="Корзина">
+      <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    </a>
+  </div>
+
+  <button class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="#">Каталог</a>
+  <a href="index.html#about-us">О нас</a>
+  <a href="reviews.html">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</div>
+
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-wrap">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>
+      <span class="bc-sep">›</span>
+      <span class="bc-current">Каталог</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- PAGE BODY -->
+<div class="page-wrap">
+  <div class="container">
+
+    <!-- Page title + toolbar -->
+    <div class="catalog-head">
+      <h1 class="catalog-title">Каталог</h1>
+      <div class="catalog-toolbar">
+        <span class="catalog-breadcrumb" id="catalogCount">Загрузка...</span>
+        <div class="toolbar-right">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none">
+              <circle cx="10.5" cy="10.5" r="6.5" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M15.5 15.5L20 20" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input type="text" id="catalogSearch" placeholder="Поиск по модели или бренду">
+          </div>
+          <button class="btn-filter" id="filterBtn">
+            Фильтр
+            <svg viewBox="0 0 20 20" fill="none"><path d="M3 5h14M6 10h8M9 15h2" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </button>
+          <label class="toggle-wrap">
+            <span class="toggle-label">Только запчасти</span>
+            <div class="toggle">
+              <input type="checkbox" id="partsToggle">
+              <span class="toggle-slider"></span>
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Catalog grid -->
+    <div class="catalog-grid" id="catalogGrid"></div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-socials">
+      <div class="social-icons">
+        <a href="https://t.me/yourname" target="_blank" class="social-icon">
+          <img src="img/tg.png" alt="Telegram">
+        </a>
+        <a href="https://wa.me/79999999999" target="_blank" class="social-icon">
+          <img src="img/wa.png" alt="WhatsApp">
+        </a>
+        <a href="https://vk.com/yourpage" target="_blank" class="social-icon">
+          <img src="img/vk.png" alt="VK">
+        </a>
+      </div>
+      <div class="footer-logo-text">AISGARD ❄</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.7 9.68 19.79 19.79 0 01.68 4.13 2 2 0 012.68 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7 9.91a16 16 0 006 6l.87-.87a2 2 0 012.11-.45c.9.31 1.83.52 2.81.7A2 2 0 0122 17.18v-.26z"/></svg>
+        <span><strong>+7-495-364-57-66</strong></span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>г. Москва</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>info@aisgard.ru</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Пн-пт : 9:00-21:00</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <span>Политика конфиденциальности</span>
+      </div>
+      <div class="footer-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>ИНН 9755304386</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<div class="popup-overlay" id="filterPopup" onclick="closePopupOnOverlay(event, 'filterPopup')">
+  <div class="filter-modal">
+
+    <div class="filter-header">
+      <h2 class="filter-title">Фильтры</h2>
+      <button class="popup-close" onclick="closePopup('filterPopup')">
+        <svg viewBox="0 0 24 24" fill="none" width="16" height="16" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Цена -->
+    <div class="filter-section">
+      <p class="filter-label">Цена</p>
+      <div class="range-wrap">
+        <div class="range-track" id="rangeTrack">
+          <div class="range-fill" id="rangeFill"></div>
+          <input type="range" class="range-input" id="priceMin"
+            min="0" max="120000" step="500" value="0">
+          <input type="range" class="range-input" id="priceMax"
+            min="0" max="120000" step="500" value="120000">
+        </div>
+        <div class="range-labels">
+          <span class="range-val" id="priceMinLabel">0 ₽</span>
+          <span class="range-val" id="priceMaxLabel">120 000 ₽</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Категория -->
+    <div class="filter-section">
+      <p class="filter-label">Категория</p>
+      <div class="filter-chips" id="filterCategories">
+        <button class="chip chip--active" data-cat="">Все</button>
+        <button class="chip" data-cat="холодильное">Холодильное</button>
+        <button class="chip" data-cat="тепловое">Тепловое</button>
+        <button class="chip" data-cat="мониторинг">Мониторинг</button>
+      </div>
+    </div>
+
+    <!-- Бренд -->
+    <div class="filter-section">
+      <p class="filter-label">Бренд</p>
+      <div class="filter-chips" id="filterBrands">
+        <button class="chip chip--active" data-brand="">Все</button>
+        <button class="chip" data-brand="Samsung">Samsung</button>
+        <button class="chip" data-brand="Bosch">Bosch</button>
+        <button class="chip" data-brand="Smeg">Smeg</button>
+        <button class="chip" data-brand="AISGARD">AISGARD</button>
+      </div>
+    </div>
+
+    <!-- Рейтинг -->
+    <div class="filter-section">
+      <p class="filter-label">Минимальный рейтинг</p>
+      <div class="filter-chips" id="filterRating">
+        <button class="chip chip--active" data-rating="0">Любой</button>
+        <button class="chip" data-rating="4">от 4.0 ★</button>
+        <button class="chip" data-rating="4.5">от 4.5 ★</button>
+        <button class="chip" data-rating="5">5.0 ★</button>
+      </div>
+    </div>
+
+    <div class="filter-footer">
+      <button class="btn-filter-reset" onclick="resetFilters()">Сбросить</button>
+      <button class="btn-filter-apply" onclick="applyFilters()">Применить</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+<script src="store.js"></script>
+<script src="cart_profile.js"></script>
+<script src="catalog.js"></script>
+
+
+
+
+<script>
+(function() {
+  var burger = document.getElementById('navBurger');
+  var menu = document.getElementById('navMobileMenu');
+  if (!burger || !menu) return;
+  burger.addEventListener('click', function() {
+    var open = menu.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  document.addEventListener('click', function(e) {
+    if (!burger.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  });
+})();
+</script>
+</body>
+</html>
