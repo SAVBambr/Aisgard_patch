@@ -703,7 +703,7 @@ body.popup-lock { overflow: hidden; }
   font-weight: 500;
   color: var(--mid);
   cursor: pointer;
-  transition: border-color 0.15s, background 0.15s, color 0.15s;
+  transition: border-color 0.15s;
 }
 
 .chip:not(.chip--active):hover {
@@ -711,7 +711,7 @@ body.popup-lock { overflow: hidden; }
   color: var(--blue);
 }
 
-.chip--active {
+.chip--active, .chip--active:hover {
   background: var(--blue);
   border-color: var(--blue);
   color: #fff;
