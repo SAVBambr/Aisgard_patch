@@ -706,7 +706,7 @@ body.popup-lock { overflow: hidden; }
   transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
 
-.chip:hover {
+.chip:not(.chip--active):hover {
   border-color: var(--blue);
   color: var(--blue);
 }
