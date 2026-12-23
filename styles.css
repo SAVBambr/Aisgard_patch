@@ -408,8 +408,9 @@ nav {
 .service-list li {
   font-size: 13px;
   color: var(--mid);
-  padding-left: 16px;
-  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
   border-top: 1px solid var(--light-border);
   padding-top: 10px;
 }
@@ -421,18 +422,11 @@ nav {
 
 .service-list li::before {
   content: '';
-  position: absolute;
-  left: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  flex-shrink: 0;
   width: 5px;
   height: 5px;
   border-radius: 50%;
   background: var(--blue);
-}
-
-.service-list li:first-child::before {
-  top: 40%;
 }
 
 /* ===================== PORTFOLIO ===================== */
